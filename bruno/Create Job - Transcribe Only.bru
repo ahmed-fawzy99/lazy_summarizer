@@ -1,0 +1,23 @@
+meta {
+  name: Create Job - Transcribe Only
+  type: http
+  seq: 2
+}
+
+post {
+  url: {{baseUrl}}/jobs
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "folder_path": "/path/to/your/videos",
+    "transcription_model": "large-v3",
+    "transcribe_only": true,
+    "summarize_only": false,
+    "llm_provider": "ollama",
+    "llm_model": null,
+    "output_path": null
+  }
+}

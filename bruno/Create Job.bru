@@ -1,0 +1,23 @@
+meta {
+  name: Create Job
+  type: http
+  seq: 1
+}
+
+post {
+  url: {{baseUrl}}/jobs
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "folder_path": "/path/to/your/videos",
+    "transcription_model": "large-v3",
+    "transcribe_only": false,
+    "summarize_only": false,
+    "llm_provider": "ollama",
+    "llm_model": "qwen:7b",
+    "output_path": null
+  }
+}

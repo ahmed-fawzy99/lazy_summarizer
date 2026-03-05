@@ -1,0 +1,15 @@
+meta {
+  name: Get Job Status
+  type: http
+  seq: 4
+}
+
+get {
+  url: {{baseUrl}}/jobs/:job_id
+  body: none
+  auth: none
+}
+
+params:path {
+  job_id: fefbe11a-2e4d-428e-bc27-f8ecf020509a
+}

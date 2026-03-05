@@ -1,0 +1,23 @@
+meta {
+  name: Create Job - Summarize Only
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{baseUrl}}/jobs
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "folder_path": "/home/ahmed/test",
+    "transcription_model": "large-v3",
+    "transcribe_only": false,
+    "summarize_only": true,
+    "llm_provider": "anthropic",
+    "llm_model": "claude-haiku-4-5",
+    "output_path": "/home/ahmed/Downloads/summary.md"
+  }
+}
